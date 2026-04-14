@@ -1,0 +1,9 @@
+lembrar do export default pra aparecer as coisas no localhost
+
+onChange={(e) => setTextoTarefa(e.target.value)} -- entender que isso é um 'evento' que dispara sempre que eu aperto uma tecla, ou seja
+pra semrpre que eu digitar, atualizar o state pra atualizar a memória
+
+a sintaxe é bem confusa, muitas chaves e colchetes
+
+sem dúvidas alguma o mais dificil é a sintaxe, muito confusa, complexa. A lógica no geral é facil entender devido ao fato de ser tipo um html
+mas a sintaxe complica!
